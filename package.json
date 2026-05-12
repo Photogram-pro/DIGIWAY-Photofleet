@@ -1,0 +1,21 @@
+{
+  "name": "photofleet",
+  "version": "0.0.0",
+  "license": "MIT",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "sst dev",
+    "frontend": "cd packages/frontend && npm run dev",
+    "sst:dev": "sst dev",
+    "sst:remove": "sst remove"
+  },
+  "devDependencies": {
+    "@tsconfig/node22": "^22",
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "sst": "^3"
+  }
+}

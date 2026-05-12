@@ -1,0 +1,53 @@
+Arguments: 
+  /opt/homebrew/Cellar/node/23.10.0/bin/node /usr/local/bin/yarn global bin
+
+PATH: 
+  /Users/matthiaskeim/.cargo/bin:/Users/matthiaskeim/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand:/Users/matthiaskeim/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli:/opt/homebrew/bin:/opt/homebrew/sbin:/usr/local/bin:/System/Cryptexes/App/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin:/opt/pkg/env/active/bin:/opt/pmk/env/global/bin:/opt/X11/bin:/Library/Apple/usr/bin:/Library/TeX/texbin:/Applications/Wireshark.app/Contents/MacOS:/Applications/VMware Fusion.app/Contents/Public:/Library/Frameworks/Mono.framework/Versions/Current/Commands:/Users/matthiaskeim/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand:/Users/matthiaskeim/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli:/Users/matthiaskeim/.pixi/bin:/Users/matthiaskeim/.sst/bin:/opt/homebrew/Caskroom/miniconda/base/bin:/opt/homebrew/Caskroom/miniconda/base/condabin:/opt/homebrew/opt/postgresql@16/bin:/Users/matthiaskeim/Library/pnpm:/Users/matthiaskeim/.bun/bin:/opt/homebrew/opt/node@22/bin:/Applications/VLC.app/Contents/MacOS:/opt/homebrew/opt/ruby/bin:/Users/matthiaskeim/.cargo/bin:/Applications/iTerm.app/Contents/Resources/utilities:/Users/matthiaskeim/Library/Application Support/JetBrains/Toolbox/scripts:/Users/matthiaskeim/.yarn/bin:/Users/matthiaskeim/.lmstudio/bin:/Users/matthiaskeim/Library/Application Support/JetBrains/Toolbox/scripts
+
+Yarn version: 
+  1.22.19
+
+Node version: 
+  23.10.0
+
+Platform: 
+  darwin arm64
+
+Trace: 
+  Error: Failed to replace env in config: ${NPM_TOKEN}
+      at /usr/local/lib/node_modules/yarn/lib/cli.js:94933:13
+      at String.replace (<anonymous>)
+      at envReplace (/usr/local/lib/node_modules/yarn/lib/cli.js:94928:16)
+      at Function.normalizeConfig (/usr/local/lib/node_modules/yarn/lib/cli.js:31938:69)
+      at NpmRegistry.<anonymous> (/usr/local/lib/node_modules/yarn/lib/cli.js:31968:34)
+      at Generator.next (<anonymous>)
+      at step (/usr/local/lib/node_modules/yarn/lib/cli.js:310:30)
+      at /usr/local/lib/node_modules/yarn/lib/cli.js:321:13
+
+npm manifest: 
+  {
+    "name": "photofleet",
+    "version": "0.0.0",
+    "workspaces": [
+      "packages/*"
+    ],
+    "scripts": {
+      "dev": "sst dev",
+      "frontend": "cd packages/frontend && npm run dev",
+      "sst:dev": "sst dev",
+      "sst:remove": "sst remove"
+    },
+    "devDependencies": {
+      "@tsconfig/node22": "^22",
+      "typescript": "^5"
+    },
+    "dependencies": {
+      "sst": "^3"
+    }
+  }
+
+yarn manifest: 
+  No manifest
+
+Lockfile: 
+  No lockfile

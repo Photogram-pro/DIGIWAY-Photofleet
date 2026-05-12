@@ -1,0 +1,1 @@
+ALTER TABLE "drone" ADD COLUMN "color" varchar(7) NOT NULL;

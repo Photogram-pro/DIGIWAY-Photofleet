@@ -1,0 +1,1 @@
+ALTER TABLE "drone" ALTER COLUMN "color" SET NOT NULL;
